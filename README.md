@@ -1,10 +1,11 @@
-- 👋 Hi, I’m @rodneymhungu
-- 👀 I’m interested in helping build/deploy data security technologies that anyone interested can use
-- 🌱 I’m currently learning what people need in the data security space
-- 💞️ I’m looking to collaborate on ... open source and accessible methods to data security
-- 📫 How to reach me ... look me up online!
+### Hi, I'm Rodney Mhungu
 
-<!---
-rodneymhungu/rodneymhungu is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Solution Engineer at Microsoft, focused on data security, governance, and compliance across the [Microsoft Purview](https://learn.microsoft.com/purview/purview) portfolio.
+
+I write about enterprise security in the age of AI — covering data protection, Zero Trust, and the Microsoft security stack in plain English.
+
+- [Website](https://rodneymhungu-site.vercel.app)
+- [Substack](https://rodneymhungu.substack.com)
+- [LinkedIn](https://www.linkedin.com/in/rodneymhungu)
+
+CIPP/E and CISM certified. Based in Amsterdam.
