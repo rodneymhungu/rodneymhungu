@@ -6,6 +6,6 @@ I write about enterprise security in the age of AI — covering data protection,
 
 - [Website](https://rodneymhungu-site.vercel.app)
 - [Substack](https://rodneymhungu.substack.com)
-- [LinkedIn](https://www.linkedin.com/in/rodneymhungu)
+- [LinkedIn](https://www.linkedin.com/in/rodney-mhungu-18a26434/)
 
 CIPP/E and CISM certified. Based in Amsterdam.
